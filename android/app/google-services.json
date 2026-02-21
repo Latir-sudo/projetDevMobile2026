@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "785391489083",
+    "project_id": "ufrsama2026",
+    "storage_bucket": "ufrsama2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785391489083:android:161dfecfc8100947688c1e",
+        "android_client_info": {
+          "package_name": "sn.ugb.UfrSama2026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUZUyoKSip_pdozdZmtm2FkQ7BdT_367Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785391489083:android:1055012ea86f4ee7688c1e",
+        "android_client_info": {
+          "package_name": "sn.ugb.eTontee.ufr_sama2026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUZUyoKSip_pdozdZmtm2FkQ7BdT_367Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
