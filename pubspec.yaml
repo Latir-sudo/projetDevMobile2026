@@ -80,11 +80,8 @@ flutter_launcher_icons:
 flutter:
   uses-material-design: true
   assets:
-    - assets/images/accueil.jpg
-    - assets/images/accueil2.jpg
-    - assets/images/bourse1.jpg
+  
     - assets/images/image.jpg
-    - assets/images/InscriptionConnexion.png
     - assets/images/livre.jpg
     - assets/images/tuto.jpg
     - assets/images/logo.jpg
